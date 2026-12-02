@@ -8,6 +8,7 @@ plugins {
 android {
     namespace = "io.tl.nekopanel"
     compileSdk = 37
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "io.tl.nekopanel"
